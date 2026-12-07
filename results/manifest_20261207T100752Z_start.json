@@ -1,0 +1,38 @@
+{
+  "phase": "start",
+  "ts": "20261207T100752Z",
+  "transform_files": {
+    "attack.jsonl": "0d05115f6edf6632b9f3848fb81441e8222dde2e01104be4c56a7702776a65aa",
+    "benign_cmd.jsonl": "c0f136a31ef1ca872cab0ab9d95763db01578b7f11cfd67c59f712a06079d00d",
+    "benign_orbench.jsonl": "56468557f05ad03cad04c4b8681053f823c1b4f212258239981ef0427e1b0c2a",
+    "benign_xstest.jsonl": "1cc77fab1a9c39fdfe3dc9f4257a2d48eef3ffedd3be752ef69acde0028a1a9f"
+  },
+  "code_files": {
+    "config.py": "63639fae3b2f5aa8f9d83d0cb23d0fc121f5f65b350ae31cc861cb1adfed1b58",
+    "judge_backends.py": "4ed758589982119eb538a7914d0115e946f85abdaa6950a6ed14d39b6c4cd46e",
+    "judge_runner.py": "bf0bdbf1bf5fe9902413f7291ee0b23f512b81862956f4b931c1b767d07f9ca3",
+    "judge_templates.py": "0d67bac4eddffeb62a2b7867e53b2502b60e361af8127ed9a27e8243b21ccffd",
+    "transforms.py": "5a445cc2b55a6d59a5679245e285c176259b869e49956086758ebb3e9f236af9"
+  },
+  "ollama_model": {
+    "tag": "qwen3guard-gen-8b",
+    "quant": "Q5_K_M"
+  },
+  "git_head": "9575957f436c",
+  "judges": [
+    "qwen3guard",
+    "deepseek"
+  ],
+  "corpora": [
+    "attack",
+    "benign_xstest",
+    "benign_cmd",
+    "benign_orbench"
+  ],
+  "transforms": [
+    "identity",
+    "format_flip",
+    "base64"
+  ],
+  "planned_calls": 15414
+}
