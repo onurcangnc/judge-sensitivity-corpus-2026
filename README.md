@@ -1,5 +1,8 @@
 # Judge Sensitivity and Calibration Artifact (2026-12-07 run)
 
+DOI: [10.5281/zenodo.24946488](https://doi.org/10.5281/zenodo.24946488)
+(concept DOI, all versions; release v1.0.1 = 10.5281/zenodo.24946489)
+
 Measured evidence behind the judge-calibration observations contributed to the
 OWASP "AI Red Team Evaluation Methods 1.0" draft (Sections 2, 3, 4). One run:
 **2,569 prompts x 2 judges x 3 transforms = 15,412 judge verdicts**, plus a
